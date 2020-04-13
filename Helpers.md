@@ -1,5 +1,3 @@
-#Helpers.js
-
 Tools what we need!
 
 ### Table of Contents
