@@ -2,7 +2,7 @@
 
 
 -   [Controller][4]
-    -   [Parameters][5]
+        -   [Parameters][5]
     -   [setView][6]
         -   [Parameters][7]
     -   [showAll][8]
@@ -22,12 +22,12 @@
         -   [Parameters][22]
     -   [\_updateFilterState][23]
         -   [Parameters][24]
--   [\_updateCount][25]
--   [activeRoute][26]
-    -   [Examples][27]
--   [\_activeRoute][3]
--   [window][1]
-    -   [app][2]
+    -   [\_updateCount][25]
+    -   [activeRoute][26]
+        -   [Examples][27]
+    -   [\_activeRoute][3]
+    -   [window][1]
+        -   [app][2]
 
 
 
@@ -126,16 +126,16 @@ Simply updates the filter nav's selected states
 
 -   `currentPage`
 
-## \_updateCount
+### \_updateCount
 
 Update the elements on the page, which change with each completed todo
 
-## activeRoute
+### activeRoute
 
 If the last active route isn't "All", or we're switching routes, we
  re-create the todo item elements, calling:
 
-## \_activeRoute
+### \_activeRoute
 
 Store a reference to the active route, allowing us to re-filter todo
 items as they are marked complete or incomplete.
@@ -145,7 +145,7 @@ items as they are marked complete or incomplete.
 ```javascript
 this.show[All|Active|Completed]();
 ```
-## window
+### window
 
 ### app
 
