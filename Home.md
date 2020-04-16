@@ -33,13 +33,13 @@ Chrome, edge, safari and FireFox compatibility.
 
 check the different modules documentations here:
 
-**[App][1]**
-**[Controller][2]**
-**[Helpers][3]**
-**[Model][4]**
-**[Store][5]**
-**[Template][6]**
-**[View][7]**
+- **[App][1]**
+- **[Controller][2]**
+- **[Helpers][3]**
+- **[Model][4]**
+- **[Store][5]**
+- **[Template][6]**
+- **[View][7]**
 
 [1]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/App
 [2]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/Controller
