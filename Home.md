@@ -29,3 +29,22 @@ She's build with a module paradigm.
 
 Chrome, edge, safari and FireFox compatibility.
 
+## API Documentation
+
+check the different modules documentations here:
+
+**[App][1]**
+**[Controller][2]**
+**[Helpers][3]**
+**[Model][4]**
+**[Store][5]**
+**[Template][6]**
+**[View][7]**
+
+[1]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/App
+[2]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/Controller
+[3]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/Helpers
+[4]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/Model
+[5]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/Store
+[6]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/Template
+[7]: https://github.com/RomainValy/ToDoMVC-OpenclassRoom-project/wiki/View
