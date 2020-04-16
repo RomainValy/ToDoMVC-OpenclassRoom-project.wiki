@@ -31,7 +31,7 @@ Chrome, edge, safari and FireFox compatibility.
 
 ## API Documentation
 
-check the different modules documentations here:
+check the different module's documentation here:
 
 - **[App][1]**
 - **[Controller][2]**
